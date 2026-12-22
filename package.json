@@ -1,0 +1,16 @@
+{
+  "name": "forex-risk-calculators",
+  "version": "1.0.0",
+  "description": "Educational pip value, position size, margin, and profit/loss calculators.",
+  "type": "module",
+  "scripts": {
+    "demo": "node examples/demo.js",
+    "demo:py": "python python/calculators.py"
+  },
+  "license": "MIT",
+  "homepage": "https://forextradelab.com/tools/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fxopenhours/forex-risk-calculators.git"
+  }
+}
